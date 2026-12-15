@@ -1,0 +1,26 @@
+[tools]
+python = "3.13"
+uv = "latest"
+
+[env]
+_.python.venv = { path = ".venv", create = true }
+
+[tasks.install]
+description = "Install dca (editable) + dev dependencies into .venv"
+run = "uv pip install -e \".[dev]\""
+
+[tasks.now]
+description = "What to do with this month's payment (S&P 500 trend + rate guard)"
+run = "python -m dca now"
+
+[tasks.report]
+description = "The full study against plain DCA over every start month since 1962: runs/<stamp>_dca/ (a few minutes)"
+run = "python -m dca report"
+
+[tasks.test]
+description = "Run the offline test suite"
+run = "pytest -q"
+
+[tasks.lint]
+description = "Lint"
+run = "ruff check src tests research"
