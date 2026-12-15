@@ -303,7 +303,7 @@ class Downtrend(_Trend):
 class Range(Shape):
     """A bounded, oscillating basket that pays to trade: flat drift, and frequent, large swings across a band.
 
-    Successor of Trading.algo.ranker.RobustRangeScorer: percentile band (outlier-robust), a drift penalty
+    Successor of the removed algo.ranker.RobustRangeScorer: percentile band (outlier-robust), a drift penalty
     (quadratic trend component vs band height, so arcs count as drift too) and an oscillation reward. The
     reward is the **harvest**: the annual log move captured by trading the band (enter when the curve
     leaves it, exit at the median or the opposite edge, see :func:`band_trades`), so more trades and wider
