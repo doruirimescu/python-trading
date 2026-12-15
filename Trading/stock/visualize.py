@@ -11,7 +11,7 @@ from Trading.stock.constants import (
     SP500_ANALYSIS_FILENAME,
 )
 from Trading.config.config import NASDAQ_GENERATED_PATH, SP500_GENERATED_PATH
-from Trading.symbols.wrapper import get_sp500_company_names
+from Trading.stock.universe import get_sp500_company_names
 import argparse
 
 def plot_bars(

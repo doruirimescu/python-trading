@@ -7,9 +7,9 @@ from Trading.stock.constants import (HELSINKI_NASDAQ_ANALYSIS_FILENAME,
                                      NASDAQ_ANALYSIS_FILENAME,
                                      SP500_ANALYSIS_FILENAME)
 from Trading.stock.gurufocus.valuation import analyze_via_gurufocus
-from Trading.symbols.wrapper import (get_nasdaq_helsinki_symbols,
-                                     get_nasdaq_symbols,
-                                     get_sp500_symbols)
+from Trading.stock.universe import (get_nasdaq_helsinki_symbols,
+                                    get_nasdaq_symbols,
+                                    get_sp500_symbols)
 from Trading.utils.custom_logging import get_logger
 
 LOGGER = get_logger("analyze_nasdaq")
