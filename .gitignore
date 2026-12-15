@@ -17,3 +17,12 @@ Trading/Live/scripts/log/
 docs/
 papers/
 Trading/generated/
+
+# Local tooling, scratch work and generated reports (never tracked)
+.claude/
+.serena/
+.vscode/
+Trading/gpt/
+Trading/ibkr/
+Trading/investment/gold.json
+reports/
