@@ -1,0 +1,22 @@
+{
+    "annualized_return": "0.7632573529472051",
+    "average_cash_per_trade": "908.0513333333333",
+    "average_trade_duration_days": "343.3333333333333",
+    "drawdown_date_end": "2023-01-04",
+    "drawdown_date_start": "2021-12-13",
+    "from_date": "2016-08-19 01:00:00",
+    "max_drawdown": "-229.06",
+    "max_loss": "-276.35",
+    "n_days": "2329",
+    "n_loss_trades": "7",
+    "n_profit_trades": "8",
+    "n_trades": "15",
+    "n_years": "6.380821917808219",
+    "profit_currency": "USD",
+    "rewards_to_risk_ratio": "1.5833326005328925",
+    "to_date": "2023-01-04 01:00:00",
+    "total_cash_invested": "13620.77",
+    "total_loss": "-1137.1899999999998",
+    "total_net_profit": "663.3599999999999",
+    "total_profit": "1800.5499999999997"
+}

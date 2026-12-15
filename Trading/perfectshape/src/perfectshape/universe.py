@@ -5,7 +5,7 @@ A universe is a list of yfinance tickers with optional metadata (name, sector). 
 
 * ``.csv``  - header row with a ``ticker`` column (optional ``name``, ``sector``)
 * ``.txt``  - one ticker per line, ``#`` comments allowed (``TICKER  # name`` also fine)
-* ``.json`` - list of tickers, or ``{ticker: name | [ticker, name, ...]}`` (the Trading/symbols format)
+* ``.json`` - list of tickers, or ``{ticker: name | [ticker, name, ...]}``
 * ``.yaml`` - list of tickers or ``{tickers: [...]}``
 
 Built-in fetchers (``perfectshape universe refresh <name>``) regenerate a list from its public source.

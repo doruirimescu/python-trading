@@ -7,7 +7,6 @@
 - Stock monitoring and analysis (fusing data from different vendors, such as XTB, yahoo finance, alphaspread)
 - Loan monitoring and analysis, for keeping track of your loans, as well as informed decision making between a loan an an investment
 - Investment monitoring and analysis, for keeping track of your investments and other assets (precious metals)
-- Symbols and constants management (investing.com, alphaspread, XTB). yfinance coming soon
 
 This framework is made to work with an [XTB client](https://github.com/doruirimescu/XTBApi). However, you can implement your own platform's client and use it with [my wrapper](https://github.com/doruirimescu/python-trading/tree/master/Trading/live/client)
 
@@ -20,15 +19,14 @@ This repo is **HUGE**, and you will probably not need 90% of the things in here.
 
 There is a lot of code that deals with data from [xAPI](http://developers.xstore.pro/documentation/). You can make a demo account [here](https://www.xtb.com/cy) and try the more advanced features of this repo, but most of the software here is self-contained.
 
+* Backtesting framework (tradelab: leakage-safe, intraday-first, auto-reports) - agents start at [Trading/backtest/AGENTS.md](Trading/backtest/AGENTS.md)
 * Loan management [here](https://github.com/doruirimescu/python-trading/blob/master/Trading/loan/README.md)
 * Investment and precious metal model [here](https://github.com/doruirimescu/python-trading/blob/master/Trading/model/investment.py)
 * Precious metal investment tracking [here](https://github.com/doruirimescu/python-trading/tree/master/Trading/investment)
 * Alerts [here](https://github.com/doruirimescu/python-trading/tree/master/Trading/live/alert)
-* Alphaspread cli for stock analysis [here](https://github.com/doruirimescu/python-trading/tree/master/Trading/stock/alphaspread)
 * Rest api [here](https://github.com/doruirimescu/python-trading/tree/master/Trading/api)
 * Daily nasdaq 100 analysis with alphaspread [here](https://github.com/doruirimescu/stock-market-data/tree/master/generated)
 * Dividend growth sustainability analysis [here](https://github.com/doruirimescu/python-trading/blob/master/Trading/stock/yfinance/dividend_sustainability.py)
-* Symbols management, this needs to be frameworked [here](https://github.com/doruirimescu/python-trading/tree/master/Trading/symbols)
 * Dealing with time [here](https://github.com/doruirimescu/python-trading/blob/master/Trading/utils/time.py). Always use these helpers.
 * Complex logical expressions: [criterion](https://github.com/doruirimescu/python-trading/blob/master/Trading/utils/criterion/readme.md)
 

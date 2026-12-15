@@ -341,61 +341,6 @@ class TradingClient(LoggingClient):
         return symbol_list
 
 
-class YFinanceLoggingClient:
-    """Read-only market data client backed by yfinance. No trading functions."""
-
-    # Maps XTB timeframe strings to yfinance interval strings
-
-
-    def __init__(self):
-        from Trading.symbols.constants import YAHOO_STOCK_SYMBOLS_DICT
-        self._symbols_dict = YAHOO_STOCK_SYMBOLS_DICT
-
-    def _yf_ticker(self, symbol: str) -> str:
-        """Resolve a YAHOO_STOCK_SYMBOLS key to its yfinance ticker symbol."""
-        entry = self._symbols_dict.get(symbol)
-        return entry[0] if entry else symbol
-
-    def get_last_n_candles_history(self, instrument: Instrument, N: int) -> dict:
-        import yfinance as yf
-        from datetime import date, timedelta
-        from Trading.model.timeframes import Timeframe, TIMEFRAME_TO_MINUTES
-
-        yf_symbol = self._yf_ticker(instrument.symbol)
-
-        tf = instrument.timeframe
-        if isinstance(tf, Timeframe):
-            period_str = tf.period
-            minutes = tf.get_minutes()
-        else:
-            period_str = str(tf)
-            minutes = TIMEFRAME_TO_MINUTES.get(period_str, 1440)
-
-        interval = tf.period
-
-        # Compute a start date that comfortably covers N candles (20 % buffer)
-        days_needed = int(minutes * N * 1.2 / 1440) + 1
-        start = (date.today() - timedelta(days=days_needed)).isoformat()
-
-        df = yf.Ticker(yf_symbol).history(start=start, interval=interval)
-        df = df.tail(N)
-
-        return {
-            'open':  df['Open'].tolist(),
-            'high':  df['High'].tolist(),
-            'low':   df['Low'].tolist(),
-            'close': df['Close'].tolist(),
-            'date':  [d.to_pydatetime().replace(tzinfo=None) for d in df.index],
-        }
-
-    def get_symbol(self, symbol: str) -> dict:
-        import yfinance as yf
-
-        yf_symbol = self._yf_ticker(symbol)
-        last_price = yf.Ticker(yf_symbol).fast_info.last_price
-        return {'ask': last_price}
-
-
 def get_cmd(position: str):
     if position.upper() == 'BUY':
         return 0

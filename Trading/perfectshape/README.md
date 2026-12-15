@@ -6,7 +6,7 @@ In **ratio mode** the same search runs over **basket ratios** in the style of `T
 `(A + B) / (C + D)` of equal-weight baskets, so it finds one group steadily outperforming another, or
 oscillating against it.
 
-Successor of `Trading/utils/range/range.py::PerfectRange` and `Trading/algo/ranker` (single-instrument range
+Successor of the removed `PerfectRange` / `algo/ranker` (single-instrument range
 ranking): same idea, generalised to multi-instrument baskets and to trends, vectorised and spread over every
 CPU core (Windows and Linux) so the S&P 500 scans in about 20 s on 16 logical cores (about 50 s on one).
 

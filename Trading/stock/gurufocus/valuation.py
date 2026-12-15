@@ -15,7 +15,7 @@ import re
 import time
 from typing import Dict, List, Optional
 
-from Trading.symbols.constants import GURUFOCUS_STOCK_SYMBOLS_DICT
+from Trading.stock.gurufocus.stocks import GURUFOCUS_STOCK_SYMBOLS_DICT
 from Trading.stock.gurufocus.gurufocus import extract_stock_info, to_valuation_analysis
 from Trading.utils.custom_logging import get_logger
 from Trading.utils.html_utils import scrape_urls_async
@@ -40,7 +40,7 @@ _PLAIN_TICKER_RE = re.compile(r"\(([^()]+)\)\s*$")
 
 
 def _build_ticker_url_index() -> Dict[str, str]:
-    """Reverse-index Trading/symbols/gurufocus/stocks.json by plain ticker
+    """Reverse-index Trading/stock/gurufocus/stocks.json by plain ticker
     (the part inside the parens when it has no "EXCHANGE:" prefix, e.g.
     "Apple Inc(AAPL)" -> "AAPL" -> its URL). A ticker that maps to more than
     one distinct URL is dropped rather than guessed at - we can't tell which

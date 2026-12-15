@@ -1,0 +1,139 @@
+{
+    "trades": [
+        {
+            "close_price": "60.69",
+            "cmd": "0",
+            "entry_date": "2016-08-19 01:00:00",
+            "exit_date": "2018-02-28 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2018, 2, 28, 1, 0), 'value': -18.08}",
+            "open_price": "53.31",
+            "symbol": "PLD.US_9"
+        },
+        {
+            "close_price": "109.95",
+            "cmd": "0",
+            "entry_date": "2016-08-19 01:00:00",
+            "exit_date": "2018-02-28 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2018, 2, 28, 1, 0), 'value': -13.62}",
+            "open_price": "93.34",
+            "symbol": "CCI.US_9"
+        },
+        {
+            "close_price": "194.4",
+            "cmd": "0",
+            "entry_date": "2016-08-19 01:00:00",
+            "exit_date": "2018-02-28 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2018, 2, 28, 1, 0), 'value': -25.03}",
+            "open_price": "223.59",
+            "symbol": "PSA.US_9"
+        },
+        {
+            "close_price": "100.64",
+            "cmd": "0",
+            "entry_date": "2016-08-19 01:00:00",
+            "exit_date": "2018-02-28 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2018, 2, 28, 1, 0), 'value': -31.13}",
+            "open_price": "101.02",
+            "symbol": "DLR.US_9"
+        },
+        {
+            "close_price": "85.03",
+            "cmd": "0",
+            "entry_date": "2016-08-19 01:00:00",
+            "exit_date": "2018-02-28 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2018, 2, 28, 1, 0), 'value': -7.76}",
+            "open_price": "80.77",
+            "symbol": "EXR.US_9"
+        },
+        {
+            "close_price": "96.44",
+            "cmd": "0",
+            "entry_date": "2020-03-17 01:00:00",
+            "exit_date": "2020-06-10 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2020, 6, 10, 1, 0), 'value': -9.17}",
+            "open_price": "70.7",
+            "symbol": "PLD.US_9"
+        },
+        {
+            "close_price": "174.23",
+            "cmd": "0",
+            "entry_date": "2020-03-17 01:00:00",
+            "exit_date": "2020-06-10 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2020, 6, 10, 1, 0), 'value': -43.15}",
+            "open_price": "146.65",
+            "symbol": "CCI.US_9"
+        },
+        {
+            "close_price": "694.68",
+            "cmd": "0",
+            "entry_date": "2020-03-17 01:00:00",
+            "exit_date": "2020-06-10 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2020, 6, 10, 1, 0), 'value': -225.86}",
+            "open_price": "574.25",
+            "symbol": "EQIX.US_9"
+        },
+        {
+            "close_price": "55.75",
+            "cmd": "0",
+            "entry_date": "2020-03-17 01:00:00",
+            "exit_date": "2020-06-10 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2020, 6, 10, 1, 0), 'value': 22.21}",
+            "open_price": "38.73",
+            "symbol": "WELL.US"
+        },
+        {
+            "close_price": "82.71",
+            "cmd": "0",
+            "entry_date": "2020-03-17 01:00:00",
+            "exit_date": "2020-06-10 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2020, 6, 10, 1, 0), 'value': 105.33}",
+            "open_price": "59.04",
+            "symbol": "SPG.US_9"
+        },
+        {
+            "close_price": "116.9",
+            "cmd": "0",
+            "entry_date": "2021-12-13 01:00:00",
+            "exit_date": "2023-01-04 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2023, 1, 4, 1, 0), 'value': -71.65}",
+            "open_price": "161.03",
+            "symbol": "PLD.US_9"
+        },
+        {
+            "close_price": "143.29",
+            "cmd": "0",
+            "entry_date": "2021-12-13 01:00:00",
+            "exit_date": "2023-01-04 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2023, 1, 4, 1, 0), 'value': -52.61}",
+            "open_price": "198.56",
+            "symbol": "CCI.US_9"
+        },
+        {
+            "close_price": "679.35",
+            "cmd": "0",
+            "entry_date": "2021-12-13 01:00:00",
+            "exit_date": "2023-01-04 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2023, 1, 4, 1, 0), 'value': -229.06}",
+            "open_price": "815.06",
+            "symbol": "EQIX.US_9"
+        },
+        {
+            "close_price": "68.84",
+            "cmd": "0",
+            "entry_date": "2021-12-13 01:00:00",
+            "exit_date": "2023-01-04 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2023, 1, 4, 1, 0), 'value': -35.45}",
+            "open_price": "83.45",
+            "symbol": "WELL.US"
+        },
+        {
+            "close_price": "121.12",
+            "cmd": "0",
+            "entry_date": "2021-12-13 01:00:00",
+            "exit_date": "2023-01-04 01:00:00",
+            "max_drawdown": "{'date': datetime.datetime(2023, 1, 4, 1, 0), 'value': -92.03}",
+            "open_price": "151.03",
+            "symbol": "SPG.US_9"
+        }
+    ]
+}
